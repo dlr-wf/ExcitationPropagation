@@ -1,0 +1,43 @@
+# Rust build output
+/target/
+
+# Python environments, caches, and compiled extensions
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.dll
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Packaging output
+/build/
+/dist/
+/wheels/
+*.egg-info/
+.eggs/
+
+# Coverage and profiling output
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.prof
+*.profraw
+*.profdata
+
+# Local settings and editor files
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+*.log
+
+# Local benchmark inputs
+/benchmarks/

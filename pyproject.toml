@@ -1,0 +1,44 @@
+[build-system]
+requires = ["maturin>=1.13,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "excitationpropagation"
+description = "Propagation of fermionic operators through fermionic excitation circuits"
+readme = "README.md"
+license = "GPL-2.0-only"
+license-files = ["LICENSE.txt"]
+authors = [
+    { name = "Erik Schultheis", email = "erik.schultheis@dlr.de" },
+    { name = "Thierry N. Kaldenbach", email = "thierry.kaldenbach@dlr.de" },
+]
+requires-python = ">=3.8"
+dependencies = ["numpy>=1.21"]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Chemistry",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Programming Language :: Rust",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Programming Language :: Python :: Implementation :: PyPy",
+]
+dynamic = ["version"]
+
+[project.urls]
+Repository = "https://github.com/dlr-wf/ExcitationPropagation"
+Issues = "https://github.com/dlr-wf/ExcitationPropagation/issues"
+Paper = "https://arxiv.org/abs/2612.19244"
+
+[project.optional-dependencies]
+examples = ["pyscf>=2.7", "tencirchem-ng>=2024.10"]
+
+[tool.maturin]
+python-source = "."
+module-name = "excitationpropagation.excitationpropagation"
+
+[tool.ruff]
+line-length = 100
+target-version = "py38"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
